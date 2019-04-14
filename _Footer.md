@@ -1,0 +1,1 @@
+# Deutsches Gymnasium Software (C) 2019
